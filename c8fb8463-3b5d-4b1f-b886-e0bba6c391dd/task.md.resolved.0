@@ -1,0 +1,12 @@
+# Task: Concept Analysis of "Price Band" (价格带)
+
+- [ ] Read and understand reference material: `knowledge_internalization.md.resolved` <!-- id: 0 -->
+- [ ] Research standard definitions and business context of "Price Band" <!-- id: 1 -->
+- [ ] Create Implementation Plan for the analysis artifact <!-- id: 2 -->
+- [ ] Draft Concept Analysis of "Price Band" <!-- id: 3 -->
+    - [ ] Define the concept (Attributes)
+    - [ ] Antecedents and Consequences
+    - [ ] Concept Map (Mermaid)
+    - [ ] Typical and Borderline cases
+- [ ] Create `price_band_analysis.md` artifact <!-- id: 4 -->
+- [ ] Verify analysis against methodology <!-- id: 5 -->
